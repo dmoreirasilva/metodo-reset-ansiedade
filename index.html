@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Método RESET da Ansiedade | Diego Moreira · Hipnoterapeuta Clínico</title>
+<meta name="description" content="Hipnoterapia clínica individual para líderes e empresários que sofrem com ansiedade. Método RESET, resultado garantido. Diego Moreira, hipnoterapeuta clínico certificado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy:   #0A1628;
+    --navy2:  #0E1D3C;
+    --gold:   #C9963D;
+    --gold2:  #E8B84B;
+    --cream:  #F8F6F1;
+    --surface:#EDE8DF;
+    --muted:  #6B7280;
+    --line:   #DDD8CF;
+    --white:  #FFFFFF;
+    --green:  #25D366;
+    --red:    #B5544A;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+  body{background:var(--cream);color:var(--navy);font-family:"Inter",system-ui,sans-serif;font-size:17px;line-height:1.65}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+
+  .container{max-width:1100px;margin:0 auto;padding:0 24px}
+  .container-sm{max-width:720px;margin:0 auto;padding:0 24px}
+  .text-gold{color:var(--gold)}
+  .text-muted{color:var(--muted)}
+  .serif{font-family:"Playfair Display",serif}
+
+  /* ── URGENCY BAR ── */
+  .urgency-bar{background:var(--gold);color:var(--navy);padding:10px 24px;text-align:center;font-size:14px;font-weight:600;position:relative;z-index:60}
+  .urgency-bar strong{font-weight:700}
+  .urgency-bar a{color:var(--navy);text-decoration:underline;margin-left:12px;white-space:nowrap}
+  .urgency-dot{display:inline-block;width:8px;height:8px;background:var(--red);border-radius:50%;margin-right:8px;animation:pulse 1.8s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+
+  /* ── BOTÕES ── */
+  .btn{display:inline-block;font-family:"Inter",sans-serif;font-weight:700;font-size:16px;padding:18px 40px;border-radius:6px;cursor:pointer;border:0;transition:transform .25s,box-shadow .25s;text-align:center;line-height:1}
+  .btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,.22)}
+  .btn-gold{background:var(--gold);color:var(--navy)}
+  .btn-navy{background:var(--navy);color:var(--white)}
+  .btn-outline{background:transparent;color:var(--white);border:2px solid var(--gold)}
+  .btn-wpp{background:var(--green);color:var(--white);display:inline-flex;align-items:center;gap:10px}
+  .btn-lg{font-size:18px;padding:22px 52px}
+  .btn-block{width:100%;display:block}
+  .btn-sub{display:block;font-size:13px;font-weight:400;opacity:.8;margin-top:5px}
+
+  /* ── NAV ── */
+  .nav{position:sticky;top:0;z-index:50;background:rgba(10,22,40,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,150,61,.2)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .nav-logo{font-family:"Playfair Display",serif;font-size:17px;color:var(--gold);letter-spacing:.02em}
+  .nav-cta{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--gold);border:1px solid rgba(201,150,61,.5);padding:9px 20px;border-radius:6px;transition:all .25s}
+  .nav-cta:hover{background:var(--gold);color:var(--navy)}
+
+  /* ── HERO ── */
+  .hero{background:var(--navy);color:var(--white);padding:96px 0 80px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;top:-100px;right:-100px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(201,150,61,.15),transparent 65%);pointer-events:none}
+  .hero::after{content:"";position:absolute;bottom:-60px;left:-80px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(201,150,61,.08),transparent 65%);pointer-events:none}
+  .hero-grid{display:grid;grid-template-columns:1.2fr 0.8fr;gap:56px;align-items:center;position:relative;z-index:1}
+  .hero-photo-wrap{flex-shrink:0}
+  .hero-photo-img{border-radius:20px;overflow:hidden;border:3px solid rgba(201,150,61,.35);box-shadow:0 24px 64px rgba(0,0,0,.4)}
+  .hero-photo-img img{width:100%;display:block;object-fit:cover;object-position:center top}
+  @media(max-width:768px){.hero-grid{display:block}.hero-photo-wrap{display:none}}
+  .hero-eyebrow{font-size:11px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+  .hero-title{font-family:"Playfair Display",serif;font-size:clamp(38px,4.5vw,62px);line-height:1.0;letter-spacing:-.02em;margin-bottom:24px}
+  .hero-title em{font-style:italic;color:var(--gold)}
+  .hero-sub{font-size:clamp(17px,1.8vw,19px);color:rgba(255,255,255,.78);max-width:560px;line-height:1.65;margin-bottom:36px}
+  .hero-sub strong{color:var(--white)}
+  .hero-badges{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:40px}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:rgba(255,255,255,.72);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);padding:7px 15px;border-radius:999px}
+  .badge::before{content:"✓";color:var(--gold);font-weight:700}
+  .hero-cta-group{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:48px}
+  .hero-disclaimer{font-size:13px;color:rgba(255,255,255,.4);margin-top:4px}
+  .hero-proof{padding-top:32px;border-top:1px solid rgba(255,255,255,.1);display:flex;gap:48px;flex-wrap:wrap}
+  .hero-proof-item{text-align:center}
+  .hero-proof-num{font-family:"Playfair Display",serif;font-size:36px;color:var(--gold);line-height:1}
+  .hero-proof-label{font-size:13px;color:rgba(255,255,255,.5);margin-top:5px;max-width:120px}
+  @keyframes btn-pulse{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
+  .btn-wpp.btn-lg{animation:btn-pulse 2.4s infinite}
+
+  /* ── PROOF STRIP ── */
+  .proof-strip{background:var(--white);border-bottom:1px solid var(--line);padding:28px 0}
+  .proof-strip-inner{display:flex;align-items:center;justify-content:center;gap:48px;flex-wrap:wrap}
+  .proof-item{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:500;color:var(--muted)}
+  .proof-item::before{content:"✦";color:var(--gold);font-size:10px}
+
+  /* ── SECTIONS ── */
+  .section-eyebrow{font-size:11px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+  .section-title{font-family:"Playfair Display",serif;font-size:clamp(28px,4vw,44px);line-height:1.1;letter-spacing:-.01em;margin-bottom:16px}
+  .section-sub{font-size:18px;color:var(--muted);max-width:560px;margin-bottom:48px}
+
+  /* ── PROBLEMA ── */
+  .problem{background:var(--surface);padding:88px 0}
+  .pain-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:40px}
+  .pain-card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:28px;border-left:3px solid var(--gold)}
+  .pain-icon{font-size:22px;margin-bottom:12px}
+  .pain-title{font-weight:700;font-size:16px;margin-bottom:8px}
+  .pain-text{color:var(--muted);font-size:15px;line-height:1.6}
+
+  /* ── MANIFESTO ── */
+  .manifesto-strip{background:var(--navy);padding:80px 0;text-align:center}
+  .manifesto-quote{font-family:"Playfair Display",serif;font-size:clamp(22px,3.5vw,36px);color:var(--white);line-height:1.35;max-width:800px;margin:0 auto;position:relative;padding:0 40px}
+  .manifesto-quote::before{content:"\201C";position:absolute;left:0;top:-.1em;color:var(--gold);font-size:1.6em;opacity:.8;font-family:"Playfair Display",serif}
+  .manifesto-author{font-size:14px;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;margin-top:24px}
+
+  /* ── MÉTODO ── */
+  .method{padding:88px 0}
+  .method-intro{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;margin-bottom:40px}
+  .method-steps{display:flex;flex-direction:column;gap:20px}
+  .step{display:flex;gap:20px;align-items:flex-start}
+  .step-num{min-width:44px;height:44px;background:var(--gold);color:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;flex-shrink:0}
+  .step-content h4{font-weight:700;font-size:16px;margin-bottom:4px}
+  .step-content p{color:var(--muted);font-size:15px}
+  .method-visual{background:var(--navy);border-radius:16px;padding:36px;color:var(--white)}
+  .method-visual h3{font-family:"Playfair Display",serif;font-size:22px;color:var(--gold);margin-bottom:24px}
+  .program-box{background:rgba(255,255,255,.05);border:1px solid rgba(201,150,61,.3);border-radius:10px;padding:24px;margin-bottom:16px}
+  .program-box:last-of-type{margin-bottom:0;border-color:var(--gold);background:rgba(201,150,61,.07)}
+  .program-label{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .program-name{font-family:"Playfair Display",serif;font-size:22px;color:var(--white);margin-bottom:6px}
+  .program-detail{font-size:13px;color:rgba(255,255,255,.5);line-height:1.5}
+  .program-featured-badge{display:inline-block;background:var(--gold);color:var(--navy);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:4px;margin-bottom:8px}
+
+  /* ── DEPOIMENTOS ── */
+  .testimonials{background:var(--surface);padding:88px 0}
+  .testimonials-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:48px}
+  .testi-card{background:var(--navy);border-radius:14px;padding:36px;color:var(--white);position:relative}
+  .testi-stars{color:var(--gold);font-size:16px;letter-spacing:3px;margin-bottom:16px}
+  .testi-quote{font-size:16px;line-height:1.7;color:rgba(255,255,255,.88);margin-bottom:24px;font-style:italic}
+  .testi-quote::before{content:"\201C";color:var(--gold);font-size:1.4em;line-height:0;margin-right:4px;vertical-align:-.1em}
+  .testi-author{display:flex;align-items:center;gap:12px}
+  .testi-avatar{width:42px;height:42px;border-radius:50%;background:rgba(201,150,61,.2);border:2px solid rgba(201,150,61,.4);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--gold);font-size:15px;flex-shrink:0}
+  .testi-name{font-weight:700;font-size:15px}
+  .testi-role{font-size:13px;color:rgba(255,255,255,.45);margin-top:2px}
+  .testi-result{margin-top:20px;background:rgba(201,150,61,.1);border-left:3px solid var(--gold);padding:10px 14px;border-radius:0 6px 6px 0;font-size:13px;color:var(--gold);font-weight:600}
+  .testi-source{font-size:12px;color:rgba(255,255,255,.35);margin-bottom:12px;letter-spacing:.5px;text-transform:uppercase;font-weight:600}
+  .testimonials-2col{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:768px){.testimonials-2col{grid-template-columns:1fr}}
+  .testi-verify-link{color:#C9963D;text-decoration:none;margin-left:6px;opacity:.75;transition:opacity .2s;font-size:11px}
+  .testi-verify-link:hover{opacity:1;text-decoration:underline}
+
+  /* ── TRANSFORMAÇÃO A→B ── */
+  .transform{padding:88px 0}
+  .ab-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:24px;align-items:center;margin-top:48px}
+  .ab-card{border-radius:14px;padding:36px}
+  .ab-card.before{background:var(--white);border:1px solid var(--line)}
+  .ab-card.after{background:var(--navy);color:var(--white)}
+  .ab-label{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-bottom:20px}
+  .ab-card.before .ab-label{color:var(--muted)}
+  .ab-card.after .ab-label{color:var(--gold)}
+  .ab-list{list-style:none}
+  .ab-list li{padding:10px 0;border-bottom:1px solid;font-size:15px;display:flex;align-items:flex-start;gap:10px}
+  .ab-card.before .ab-list li{border-color:var(--line);color:var(--muted)}
+  .ab-card.after .ab-list li{border-color:rgba(255,255,255,.1);color:rgba(255,255,255,.88)}
+  .ab-list li::before{flex-shrink:0;margin-top:2px}
+  .ab-card.before .ab-list li::before{content:"✗";color:var(--red)}
+  .ab-card.after .ab-list li::before{content:"✓";color:var(--gold)}
+  .ab-arrow{font-size:36px;color:var(--gold);text-align:center}
+
+  /* ── DIEGO ── */
+  .about{background:var(--surface);padding:88px 0}
+  .about-inner{display:grid;grid-template-columns:1fr 1.4fr;gap:64px;align-items:start}
+  .about-photos{display:flex;flex-direction:column;gap:16px}
+  .about-photo-main{border-radius:16px;overflow:hidden;aspect-ratio:4/5;position:relative}
+  .about-photo-main img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+  .about-photo-caption{font-size:12px;color:var(--muted);text-align:center;margin-top:8px;font-style:italic}
+  @media(max-width:768px){.about-photo-main{aspect-ratio:3/4}}
+  .about-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(201,150,61,.4);padding:6px 14px;border-radius:999px;margin-bottom:20px}
+  .about-title{font-family:"Playfair Display",serif;font-size:clamp(26px,3.5vw,40px);line-height:1.1;margin-bottom:20px}
+  .about-text{color:var(--muted);font-size:16px;line-height:1.75;margin-bottom:14px}
+  .about-credentials{display:flex;flex-direction:column;gap:10px;margin-top:28px}
+  .credential{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:500}
+  .credential::before{content:"✦";color:var(--gold);font-size:12px;flex-shrink:0}
+
+  /* ── COMO FUNCIONA A CONVERSA ── */
+  .howto{background:var(--navy);padding:88px 0;color:var(--white);text-align:center}
+  .howto .section-title{color:var(--white)}
+  .howto .section-sub{color:rgba(255,255,255,.6);margin:0 auto 48px}
+  .howto-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-bottom:48px;position:relative}
+  .howto-steps::before{content:"";position:absolute;top:32px;left:calc(100%/6);right:calc(100%/6);height:1px;background:rgba(201,150,61,.25);z-index:0}
+  .howto-step{position:relative;z-index:1;padding:0 20px}
+  .howto-num{width:64px;height:64px;border-radius:50%;background:var(--navy2);border:2px solid rgba(201,150,61,.4);display:flex;align-items:center;justify-content:center;font-family:"Playfair Display",serif;font-size:24px;color:var(--gold);margin:0 auto 20px}
+  .howto-step h4{font-weight:700;font-size:16px;color:var(--white);margin-bottom:8px}
+  .howto-step p{font-size:14px;color:rgba(255,255,255,.55);line-height:1.6}
+  .howto-note{font-size:14px;color:rgba(255,255,255,.4);margin-top:20px}
+
+  /* ── GARANTIA ── */
+  .guarantee{background:var(--cream);padding:80px 0;text-align:center}
+  .guarantee-box{background:var(--navy);border:1px solid rgba(201,150,61,.3);border-radius:16px;padding:56px 48px;max-width:700px;margin:0 auto}
+  .guarantee-icon{font-size:52px;margin-bottom:20px}
+  .guarantee-title{font-family:"Playfair Display",serif;font-size:clamp(24px,3.5vw,36px);color:var(--gold);margin-bottom:16px}
+  .guarantee-text{font-size:17px;color:rgba(255,255,255,.78);line-height:1.75}
+  .guarantee-cta{margin-top:32px}
+
+  /* ── PARA QUEM ── */
+  .forwho{background:var(--surface);padding:88px 0}
+  .forwho-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+  .forwho-card{border-radius:12px;padding:32px}
+  .forwho-card.yes{background:var(--navy);color:var(--white)}
+  .forwho-card.no{background:var(--white);border:1px solid var(--line)}
+  .forwho-card h3{font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:20px}
+  .forwho-card.yes h3{color:var(--gold)}
+  .forwho-card.no h3{color:var(--muted)}
+  .forwho-list{list-style:none}
+  .forwho-list li{padding:10px 0;border-bottom:1px solid;font-size:15px;display:flex;gap:10px;align-items:flex-start}
+  .forwho-card.yes .forwho-list li{border-color:rgba(255,255,255,.08);color:rgba(255,255,255,.85)}
+  .forwho-card.no .forwho-list li{border-color:var(--line);color:var(--muted)}
+  .forwho-card.yes .forwho-list li::before{content:"✓";color:var(--gold);font-weight:700;flex-shrink:0}
+  .forwho-card.no .forwho-list li::before{content:"✗";color:var(--red);flex-shrink:0}
+
+  /* ── FAQ ── */
+  .faq{background:var(--cream);padding:88px 0}
+  .faq-list{margin-top:40px;display:flex;flex-direction:column;gap:14px}
+  .faq-item{background:var(--white);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .faq-q{font-weight:700;font-size:16px;padding:24px 28px;color:var(--navy);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .faq-q::after{content:"+";color:var(--gold);font-size:22px;line-height:1;flex-shrink:0;transition:transform .25s}
+  .faq-item.open .faq-q::after{transform:rotate(45deg)}
+  .faq-a{color:var(--muted);font-size:15px;line-height:1.7;padding:0 28px 24px;display:none}
+  .faq-item.open .faq-a{display:block}
+
+  /* ── CTA FINAL ── */
+  .cta-final{background:var(--navy);padding:100px 0;text-align:center;color:var(--white)}
+  .cta-final h2{font-family:"Playfair Display",serif;font-size:clamp(30px,5vw,54px);line-height:1.1;margin-bottom:16px}
+  .cta-final h2 em{font-style:italic;color:var(--gold)}
+  .cta-final p{font-size:19px;color:rgba(255,255,255,.65);max-width:520px;margin:0 auto 40px}
+  .cta-scarcity{display:inline-block;background:rgba(201,150,61,.12);border:1px solid rgba(201,150,61,.3);color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:10px 24px;border-radius:999px;margin-bottom:32px}
+  .cta-buttons{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+  /* ── MICRO CTA BAR ── */
+  .micro-cta{background:rgba(201,150,61,.08);border-top:1px solid rgba(201,150,61,.2);border-bottom:1px solid rgba(201,150,61,.2);padding:28px 24px;text-align:center}
+  .micro-cta p{font-size:16px;color:var(--navy);margin-bottom:16px}
+  .micro-cta strong{font-weight:700}
+
+  /* ── FOOTER ── */
+  footer{background:var(--navy2);padding:40px 0;border-top:1px solid rgba(255,255,255,.06)}
+  .footer-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+  .footer-brand{font-family:"Playfair Display",serif;font-size:16px;color:var(--gold)}
+  .footer-text{font-size:13px;color:rgba(255,255,255,.3)}
+
+  /* ── CIÊNCIA ── */
+  .science{background:var(--navy2);padding:88px 0;color:var(--white)}
+  .science .section-eyebrow,.science .section-title{text-align:center}
+  .science .section-title{color:var(--white);margin-bottom:16px}
+  .science-intro{text-align:center;font-size:17px;color:rgba(255,255,255,.65);max-width:660px;margin:0 auto 52px;line-height:1.8}
+  .science-intro strong{color:var(--white)}
+  .sci-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:44px}
+  .sci-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-top:3px solid var(--gold);border-radius:12px;padding:30px 26px}
+  .sci-badge{display:inline-block;font-size:10px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--gold);background:rgba(201,150,61,.12);border:1px solid rgba(201,150,61,.3);border-radius:4px;padding:4px 10px;margin-bottom:18px}
+  .sci-finding{font-family:"Playfair Display",serif;font-size:1rem;color:var(--white);line-height:1.6;font-style:italic;margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.09)}
+  .sci-finding::before{content:"\201C";color:var(--gold);font-size:1.3em}
+  .sci-finding::after{content:"\201D";color:var(--gold);font-size:1.3em}
+  .sci-implication{font-size:14px;color:rgba(255,255,255,.52);line-height:1.75;margin-bottom:14px}
+  .sci-pmid{font-size:11px;color:rgba(255,255,255,.28);border-top:1px solid rgba(255,255,255,.07);padding-top:10px}
+  .sci-pmid a{color:rgba(201,150,61,.55);text-decoration:none;font-weight:600}
+  .sci-pmid a:hover{color:var(--gold)}
+  .sci-bridge{max-width:680px;margin:0 auto 52px;background:rgba(201,150,61,.09);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:24px 28px;font-size:16px;color:rgba(255,255,255,.8);line-height:1.8}
+  .sci-bridge strong{color:var(--gold)}
+  .sci-table-wrap{background:rgba(255,255,255,.03);border-radius:12px;padding:32px;border:1px solid rgba(255,255,255,.07)}
+  .sci-table-title{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+  .sci-table{width:100%;border-collapse:collapse;font-size:14px}
+  .sci-table th{text-align:left;padding:10px 14px;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:rgba(255,255,255,.35);border-bottom:1px solid rgba(255,255,255,.1)}
+  .sci-table td{padding:11px 14px;border-bottom:1px solid rgba(255,255,255,.05);vertical-align:top;line-height:1.6;color:rgba(255,255,255,.65)}
+  .sci-table tr:last-child td{border-bottom:none}
+  .sci-table td:first-child{color:rgba(255,255,255,.9);font-weight:600;width:28%}
+  .sci-table td:last-child{width:15%}
+  .sci-pmid-link{display:inline-block;background:rgba(201,150,61,.14);border:1px solid rgba(201,150,61,.28);color:var(--gold);font-size:11px;font-weight:700;padding:4px 8px;border-radius:4px;text-decoration:none;white-space:nowrap}
+  .sci-pmid-link:hover{background:var(--gold);color:var(--navy)}
+  .sci-disclaimer{font-size:12px;color:rgba(255,255,255,.28);text-align:center;margin-top:24px;line-height:1.7}
+  .sci-disclaimer a{color:rgba(201,150,61,.45);text-decoration:none}
+  @media(max-width:768px){.sci-cards{grid-template-columns:1fr}}
+
+  /* ── ANIMAÇÃO ── */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ── STICKY WHATSAPP ── */
+  .wpp-sticky{position:fixed;bottom:28px;right:28px;z-index:100;background:var(--green);color:var(--white);height:60px;border-radius:30px;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 22px;font-weight:700;font-size:15px;box-shadow:0 8px 28px rgba(37,211,102,.45);transition:transform .25s,box-shadow .25s;white-space:nowrap;text-decoration:none}
+  .wpp-sticky:hover{transform:translateY(-3px);box-shadow:0 14px 36px rgba(37,211,102,.55)}
+  .wpp-sticky svg{flex-shrink:0}
+  @media(max-width:768px){.wpp-sticky{width:60px;height:60px;padding:0;border-radius:50%;font-size:0;gap:0}.wpp-label{display:none}}
+
+  /* ── RESPONSIVO ── */
+  @media(max-width:768px){
+    .method-intro{grid-template-columns:1fr}
+    .about-inner{grid-template-columns:1fr}
+    .about-photo{aspect-ratio:16/9}
+    .ab-grid{grid-template-columns:1fr;gap:16px}
+    .ab-arrow{transform:rotate(90deg)}
+    .forwho-grid{grid-template-columns:1fr}
+    .hero-proof{gap:24px}
+    .cta-buttons{flex-direction:column;align-items:center}
+    .howto-steps{grid-template-columns:1fr}
+    .howto-steps::before{display:none}
+    .proof-strip-inner{gap:24px;justify-content:flex-start}
+    .testimonials-grid{grid-template-columns:1fr}
+    .urgency-bar a{display:none}
+    .guarantee-box{padding:36px 24px}
+  }
+</style>
+
+<!-- ── Google Ads — Global Site Tag ──────────────────────────────────────────
+     Google Tag ID: AW-17297473078
+     Conversion Tag ID: AW-17297472874
+─────────────────────────────────────────────────────────────────────────────── -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17297473078"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-17297473078', { allow_enhanced_conversions: true });
+  gtag('config', 'AW-17297472874', { allow_enhanced_conversions: true });
+</script>
+
+
+</head>
+<body>
+
+<!-- URGENCY BAR -->
+<div class="urgency-bar">
+  <span class="urgency-dot"></span>
+  <strong>Apenas 2 vagas disponíveis</strong> nesse mês · Atendimento 1:1 exclusivo
+  <a href="#cta">Verificar disponibilidade →</a>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <span class="nav-logo">Diego Moreira</span>
+      <a href="#cta" class="nav-cta">Quero minha vaga</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Hipnoterapia Clínica · Método RESET da Ansiedade</p>
+        <h1 class="hero-title">
+          A ansiedade tem raiz.<br>O Método RESET trata <em>na raiz.</em>
+        </h1>
+        <p class="hero-sub">
+          Para empresários e líderes que já tentaram terapia, coaching e meditação e continuam carregando a ansiedade que sabota sua liderança e sua vida pessoal.
+          <strong>Resultado garantido.</strong>
+        </p>
+        <div class="hero-badges">
+          <span class="badge">Hipnoterapia clínica individualizada</span>
+          <span class="badge">Online para todo o Brasil</span>
+          <span class="badge">100% de garantia de resultado</span>
+          <span class="badge">Ansiedade · Pânico · Medos · Burnout · Insônia</span>
+          <span class="badge">⭐ 5 estrelas no Google</span>
+        </div>
+        <div class="hero-cta-group">
+          <a href="https://wa.me/5532984254542?text=Olá%20Diego!%20Quero%20conhecer%20o%20Método%20RESET%20da%20Ansiedade%20e%20verificar%20se%20tenho%20perfil%20para%20entrar" class="btn btn-wpp btn-lg" target="_blank">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Verificar minha vaga agora
+            <span class="btn-sub">Resposta em minutos · Vagas limitadas</span>
+          </a>
+          <span class="hero-disclaimer">Diego avalia seu perfil antes de aceitar. Vagas são limitadas.</span>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-img">
+          <img src="img/diego-hero.jpg" alt="Diego Moreira, Hipnoterapeuta Clínico" width="460" height="560">
+        </div>
+      </div>
+    </div>
+    <div class="hero-proof">
+      <div class="hero-proof-item">
+        <div class="hero-proof-num">100%</div>
+        <div class="hero-proof-label">de garantia de resultado</div>
+      </div>
+      <div class="hero-proof-item">
+        <div class="hero-proof-num">+100</div>
+        <div class="hero-proof-label">líderes e empresários atendidos</div>
+      </div>
+      <div class="hero-proof-item">
+        <div class="hero-proof-num">3–6m</div>
+        <div class="hero-proof-label">de transformação real e duradoura</div>
+      </div>
+      <div class="hero-proof-item">
+        <div class="hero-proof-num">1:1</div>
+        <div class="hero-proof-label">atendimento exclusivamente individual</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF STRIP -->
+<div class="proof-strip">
+  <div class="proof-strip-inner">
+    <div class="proof-item">Hipnoterapeuta Clínico Certificado</div>
+    <div class="proof-item">Especialista em Reprogramação Mental</div>
+    <div class="proof-item">Fundador do Instituto Diego Moreira</div>
+    <div class="proof-item">Atendimento Online · Todo o Brasil</div>
+  </div>
+</div>
+
+<!-- PROBLEMA -->
+<section class="problem reveal">
+  <div class="container">
+    <p class="section-eyebrow">O peso que você carrega</p>
+    <h2 class="section-title">Se você é um líder ansioso,<br>reconhece esses padrões.</h2>
+    <p class="section-sub">A ansiedade de um executivo não aparece como fraqueza visível. Aparece como padrões invisíveis que drenam desempenho e qualidade de vida.</p>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <div class="pain-icon">🔄</div>
+        <div class="pain-title">Não consegue desligar</div>
+        <div class="pain-text">Nem no fim de semana, nem nas férias. A cabeça não para. Mesmo quando o corpo está em repouso.</div>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">⚡</div>
+        <div class="pain-title">Reage mais do que decide</div>
+        <div class="pain-text">Situações pequenas geram reações desproporcionais. Você se pega irritado ou paralisado por coisas que "não deveriam te afetar tanto."</div>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">👻</div>
+        <div class="pain-title">Presente no corpo, ausente na vida</div>
+        <div class="pain-text">Está em casa pensando no trabalho. Construiu tudo, mas não consegue aproveitar nada de verdade.</div>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">🔁</div>
+        <div class="pain-title">Já tentou de tudo e nada durou</div>
+        <div class="pain-text">Terapia, coaching, meditação, farmácia. Melhora por um tempo. Depois volta tudo. Porque o padrão na raiz nunca mudou.</div>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">🎭</div>
+        <div class="pain-title">Carrega o peso sozinho</div>
+        <div class="pain-text">Líder não pode demonstrar fraqueza. Então você esconde. E o peso aumenta enquanto a performance cai.</div>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">🎯</div>
+        <div class="pain-title">Sente que está abaixo do seu potencial</div>
+        <div class="pain-text">Você sabe que tem muito mais a dar. Mas algo dentro segura. E você não consegue nomear exatamente o quê.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA DORES -->
+<div style="background:var(--white);border-top:1px solid rgba(201,150,61,.25);border-bottom:1px solid rgba(201,150,61,.25);padding:44px 24px;text-align:center">
+  <p style="font-size:19px;font-weight:700;color:var(--navy);margin-bottom:6px">Se você se identificou com algum desses padrões,</p>
+  <p style="font-size:16px;color:var(--muted);margin-bottom:28px">a conversa inicial com Diego é gratuita e sem compromisso.</p>
+  <a href="https://wa.me/5532984254542?text=Olá%20Diego!%20Me%20identifiquei%20com%20os%20padrões%20de%20ansiedade%20e%20quero%20entender%20o%20Método%20RESET" class="btn btn-wpp btn-lg" target="_blank">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    Quero entender meu caso com Diego
+  </a>
+</div>
+
+<!-- MANIFESTO -->
+<section class="manifesto-strip reveal">
+  <div class="container">
+    <blockquote class="manifesto-quote">
+      Chega de repetir padrões negativos que sua mente recebeu de herança. Os problemas não estão fora, estão dentro. E tudo que foi programado errado pode ser reprogramado.
+    </blockquote>
+    <p class="manifesto-author">Diego Moreira · Fundador do Método RESET da Ansiedade</p>
+  </div>
+</section>
+
+<!-- CIÊNCIA -->
+<section class="science reveal">
+  <div class="container">
+    <p class="section-eyebrow">Respaldo científico</p>
+    <h2 class="section-title">Reprogramação mental não é<br>metáfora. É o que a ciência prova.</h2>
+    <p class="science-intro">Estudos publicados nas revistas científicas mais respeitadas do mundo confirmam o que o Método RESET aplica na prática: <strong>o cérebro adulto muda, padrões podem ser reescritos, e a raiz do comportamento está onde a terapia convencional raramente chega.</strong></p>
+
+    <div class="sci-cards">
+
+      <div class="sci-card">
+        <span class="sci-badge">PNAS · Maguire et al. · 2000</span>
+        <p class="sci-finding">Taxistas de Londres que praticavam navegação complexa desenvolveram volume significativamente maior no hipocampo. O cérebro adulto muda estruturalmente com a prática.</p>
+        <p class="sci-implication">Reprogramação mental é fato neurológico, não autoajuda. O Método RESET não pede que você "force a vontade". Ele acessa o nível onde os padrões estão gravados — e o cérebro literalmente muda.</p>
+        <div class="sci-pmid">PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/10716738/" target="_blank" rel="noopener">10716738</a> · PubMed · Proceedings of the National Academy of Sciences</div>
+      </div>
+
+      <div class="sci-card">
+        <span class="sci-badge">Journal of Psychiatric Research · Hofmann &amp; Smits · 2008</span>
+        <p class="sci-finding">Mudar a forma de pensar sobre uma situação produz respostas comportamentais diferentes. A reestruturação cognitiva tem eficácia comprovada no tratamento de ansiedade.</p>
+        <p class="sci-implication">Ansiedade não é só sentimento. É um padrão de interpretação instalado. Quando o padrão muda, a resposta muda junto. É isso que o Método RESET trata — não o sintoma, o padrão.</p>
+        <div class="sci-pmid">PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/18363421/" target="_blank" rel="noopener">18363421</a> · PubMed · Journal of Psychiatric Research</div>
+      </div>
+
+      <div class="sci-card">
+        <span class="sci-badge">Cerebral Cortex · Buhle et al. · 2014</span>
+        <p class="sci-finding">Reinterpretar um evento ativa regiões do córtex pré-frontal — a área responsável por regular emoções. A mudança de padrão cognitivo tem assinatura neurológica mensurável.</p>
+        <p class="sci-implication">Cada sessão do Método RESET que reinterpreta um padrão antigo não é conversa — é intervenção neurológica. O cérebro do cliente literalmente ativa circuitos novos.</p>
+        <div class="sci-pmid">PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/23765157/" target="_blank" rel="noopener">23765157</a> · PubMed · Cerebral Cortex</div>
+      </div>
+
+    </div>
+
+    <div class="sci-bridge">
+      <strong>Por que a terapia convencional "não dura" para muitos líderes:</strong> ela trabalha na camada consciente. Você fala sobre o problema, ganha insight — mas o padrão subconsciente continua rodando. O Método RESET vai onde o padrão realmente está. E a ciência mostra que esse nível muda quando acessado da forma certa.
+    </div>
+
+    <div class="sci-table-wrap">
+      <p class="sci-table-title">Base científica completa — estudos verificáveis no PubMed</p>
+      <table class="sci-table">
+        <thead>
+          <tr><th>Autores / Ano</th><th>Achado — relevância para o Método RESET</th><th>PubMed</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Maguire et al., 2000</td>
+            <td>Prática sistemática altera estrutura física do cérebro adulto — neuroplasticidade comprovada por imagem.</td>
+            <td><a class="sci-pmid-link" href="https://pubmed.ncbi.nlm.nih.gov/10716738/" target="_blank" rel="noopener">PMID 10716738</a></td>
+          </tr>
+          <tr>
+            <td>Draganski et al., 2004</td>
+            <td>Aprender uma nova habilidade aumenta a massa cinzenta em semanas — o cérebro muda mais rápido do que se pensava.</td>
+            <td><a class="sci-pmid-link" href="https://pubmed.ncbi.nlm.nih.gov/14737157/" target="_blank" rel="noopener">PMID 14737157</a></td>
+          </tr>
+          <tr>
+            <td>Hofmann &amp; Smits, 2008</td>
+            <td>Reestruturação cognitiva altera respostas comportamentais — base do tratamento de ansiedade na raiz.</td>
+            <td><a class="sci-pmid-link" href="https://pubmed.ncbi.nlm.nih.gov/18363421/" target="_blank" rel="noopener">PMID 18363421</a></td>
+          </tr>
+          <tr>
+            <td>Carpenter et al., 2018</td>
+            <td>Intervenções cognitivo-comportamentais têm eficácia comprovada em múltiplas condições — ansiedade, pânico e fobias incluídas.</td>
+            <td><a class="sci-pmid-link" href="https://pubmed.ncbi.nlm.nih.gov/29451967/" target="_blank" rel="noopener">PMID 29451967</a></td>
+          </tr>
+          <tr>
+            <td>Buhle et al., 2014</td>
+            <td>Reinterpretar eventos ativa córtex pré-frontal — mudança cognitiva tem assinatura neurológica real, mensurável por ressonância magnética.</td>
+            <td><a class="sci-pmid-link" href="https://pubmed.ncbi.nlm.nih.gov/23765157/" target="_blank" rel="noopener">PMID 23765157</a></td>
+          </tr>
+          <tr>
+            <td>Bandura, 1977</td>
+            <td>A crença na própria capacidade (autoeficácia) prediz iniciação e persistência em comportamentos melhor do que qualquer outra variável. Crenças limitantes têm efeito real e mensurável.</td>
+            <td><a class="sci-pmid-link" href="https://pubmed.ncbi.nlm.nih.gov/847061/" target="_blank" rel="noopener">PMID 847061</a></td>
+          </tr>
+          <tr>
+            <td>Richardson et al., 2012</td>
+            <td>Fatores psicológicos — crenças, autoeficácia e mentalidade — predizem desempenho tão fortemente quanto inteligência cognitiva. Mudar o padrão muda o resultado.</td>
+            <td><a class="sci-pmid-link" href="https://pubmed.ncbi.nlm.nih.gov/22352812/" target="_blank" rel="noopener">PMID 22352812</a></td>
+          </tr>
+          <tr>
+            <td>Roberts et al., 2006</td>
+            <td>Revisão de 92 estudos longitudinais: traços e padrões de personalidade mudam ao longo da vida. O que foi instalado pode ser alterado com a intervenção certa.</td>
+            <td><a class="sci-pmid-link" href="https://pubmed.ncbi.nlm.nih.gov/16435954/" target="_blank" rel="noopener">PMID 16435954</a></td>
+          </tr>
+          <tr>
+            <td>Bleidorn et al., 2018</td>
+            <td>Eventos de vida e intervenções significativas alteram traços de personalidade de forma mensurável e persistente.</td>
+            <td><a class="sci-pmid-link" href="https://pubmed.ncbi.nlm.nih.gov/27716921/" target="_blank" rel="noopener">PMID 27716921</a></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="sci-disclaimer">Todos os estudos verificáveis em <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">pubmed.ncbi.nlm.nih.gov</a> — busque pelo PMID. O Método RESET da Ansiedade não substitui acompanhamento médico ou psiquiátrico quando indicado.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section class="method reveal">
+  <div class="container">
+    <div class="method-intro">
+      <div>
+        <p class="section-eyebrow">Como funciona</p>
+        <h2 class="section-title">O Método RESET da Ansiedade</h2>
+        <p class="section-sub">Não é coaching. Não é terapia convencional. É um tratamento que vai à raiz, onde os padrões realmente estão.</p>
+        <div class="method-steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h4>Identificação dos padrões</h4>
+              <p>Mapeamos os programas mentais que causam a ansiedade, a maioria instalada décadas atrás, rodando no piloto automático até hoje.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h4>Reprogramação via hipnoterapia clínica</h4>
+              <p>Acesso direto ao subconsciente, onde ficam os padrões. Não é força de vontade. É um método que reescreve os padrões na raiz.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h4>Acompanhamento individual contínuo</h4>
+              <p>Encontros individuais para consolidar novos padrões, ajustar o processo e garantir que a transformação seja permanente.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <div class="step-content">
+              <h4>Resultado garantido</h4>
+              <p>Liderança leve, clara e de alto desempenho no trabalho e em casa. Para quem está comprometido, o método funciona. Sempre.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="method-visual">
+        <h3>Programa Individual Exclusivo</h3>
+        <div class="program-box">
+          <div class="program-label">Programa Intensivo</div>
+          <div class="program-name">3 Meses</div>
+          <div class="program-detail">Ideal para um padrão específico a reprogramar. Resultados profundos em menor tempo. Sessões individuais semanais via videochamada.</div>
+        </div>
+        <div class="program-box">
+          <div class="program-featured-badge">★ Mais Completo</div>
+          <div class="program-label">Programa Premium</div>
+          <div class="program-name">6 Meses</div>
+          <div class="program-detail">Para transformação completa e definitiva. Trabalha múltiplos padrões com maior profundidade. Resultado mais sólido e duradouro.</div>
+        </div>
+        <p style="font-size:13px;color:rgba(255,255,255,.4);margin-top:20px;line-height:1.6">Em uma conversa inicial, Diego avalia qual programa é o mais adequado para o seu caso.</p>
+        <a href="https://wa.me/5532984254542?text=Olá%20Diego!%20Quero%20saber%20qual%20programa%20é%20o%20mais%20adequado%20para%20mim" class="btn btn-gold btn-block" style="margin-top:24px;text-align:center;display:block" target="_blank">Descobrir qual é o meu programa</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MICRO CTA -->
+<div class="micro-cta reveal">
+  <div class="container">
+    <p><strong>Esses resultados são possíveis para você.</strong> Uma conversa inicial revela se o método é adequado para o seu caso.</p>
+    <a href="https://wa.me/5532984254542?text=Olá%20Diego!%20Quero%20conhecer%20o%20Método%20RESET%20e%20verificar%20se%20é%20para%20mim" class="btn btn-gold" target="_blank">Conversar com Diego →</a>
+  </div>
+</div>
+
+<!-- TRANSFORMAÇÃO A→B -->
+<section class="transform reveal">
+  <div class="container">
+    <p class="section-eyebrow">A transformação</p>
+    <h2 class="section-title">Do estado A ao estado B</h2>
+    <p class="section-sub">Em 3 a 6 meses de tratamento, isso é o que muda de forma permanente.</p>
+    <div class="ab-grid">
+      <div class="ab-card before">
+        <div class="ab-label">Hoje, sem o método</div>
+        <ul class="ab-list">
+          <li>Liderança pesada, carrega mais do que precisa</li>
+          <li>Ansiedade controlando decisões e reações</li>
+          <li>Não consegue desligar nem nas férias</li>
+          <li>Presente no corpo, ausente em casa</li>
+          <li>Resultados abaixo do seu potencial real</li>
+          <li>Já tentou de tudo, nada durou de verdade</li>
+        </ul>
+      </div>
+      <div class="ab-arrow">→</div>
+      <div class="ab-card after">
+        <div class="ab-label">Depois do método RESET</div>
+        <ul class="ab-list">
+          <li>Liderança leve, força sem o peso emocional</li>
+          <li>Você no controle total das suas reações</li>
+          <li>Desliga de verdade, descansa, recarrega e produz mais</li>
+          <li>Totalmente presente com família e equipe</li>
+          <li>Performance no topo do seu potencial real</li>
+          <li>Padrão reprogramado, mudança que fica</li>
+        </ul>
+      </div>
+    </div>
+    <!-- CTA A→B -->
+    <div style="text-align:center;margin-top:48px">
+      <a href="https://wa.me/5532984254542?text=Ol%C3%A1%20Diego!%20Quero%20essa%20transforma%C3%A7%C3%A3o%20e%20verificar%20se%20tenho%20perfil%20para%20o%20M%C3%A9todo%20RESET" class="btn btn-gold btn-lg" target="_blank">Quero essa transformação →</a>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE DIEGO -->
+<section class="about reveal">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-photos">
+        <div class="about-photo-main">
+          <img src="img/diego-perfil.jpg" alt="Diego Moreira, Hipnoterapeuta Clínico" loading="lazy">
+        </div>
+        <p class="about-photo-caption">Diego Moreira · Hipnoterapeuta Clínico</p>
+      </div>
+      <div>
+        <span class="about-tag">Quem é Diego Moreira</span>
+        <h2 class="about-title">O método vem de quem viveu o burnout de liderança e encontrou a saída definitiva.</h2>
+        <p class="about-text">
+          Fui major do Exército Brasileiro e liderava mais de 100 homens. Era treinado para nunca fraquear. Decisão firme. Presença de comando. Controle absoluto.
+        </p>
+        <p class="about-text">
+          Até que a ansiedade foi me tomando por dentro, silenciosamente. Entrei em burnout. Cheguei ao ponto de quase perder a capacidade de ser o pai que queria ser para minha filha.
+        </p>
+        <p class="about-text">
+          Quando reprogramei os padrões que a vida havia instalado errado em mim, tudo mudou em níveis que a terapia convencional jamais tinha chegado. Entendi: todo líder que conheço carrega alguma versão desse peso. Por isso criei o Método RESET.
+        </p>
+        <div class="about-credentials">
+          <div class="credential">Hipnoterapeuta clínico certificado</div>
+          <div class="credential">Especialista em reprogramação de padrões mentais</div>
+          <div class="credential">Tratamento de ansiedade, pânico, medos e burnout executivo</div>
+          <div class="credential">Fundador do Instituto Diego Moreira</div>
+          <div class="credential">Atende exclusivamente empresários, executivos e líderes</div>
+        </div>
+        <a href="https://wa.me/5532984254542?text=Ol%C3%A1%20Diego!%20Li%20sua%20hist%C3%B3ria%20e%20quero%20conversar%20sobre%20o%20M%C3%A9todo%20RESET" class="btn btn-wpp" style="margin-top:32px;display:inline-flex;align-items:center;gap:10px" target="_blank">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.122.554 4.112 1.523 5.84L0 24l6.336-1.503A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.895 0-3.668-.516-5.187-1.414l-.372-.22-3.764.893.952-3.667-.242-.387A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          Conversar sobre o meu caso com Diego
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA A CONVERSA -->
+<section class="howto reveal">
+  <div class="container">
+    <p class="section-eyebrow">Próximos passos</p>
+    <h2 class="section-title">Como funciona a conversa inicial</h2>
+    <p class="section-sub">Diego avalia seu caso e você avalia o método.</p>
+    <div class="howto-steps">
+      <div class="howto-step">
+        <div class="howto-num">1</div>
+        <h4>Você envia mensagem</h4>
+        <p>Clica no botão e fala com Diego diretamente no WhatsApp. Resposta em minutos.</p>
+      </div>
+      <div class="howto-step">
+        <div class="howto-num">2</div>
+        <h4>Diego entende seu caso</h4>
+        <p>3 perguntas rápidas para entender sua situação. Diego avalia se o método é adequado para você.</p>
+      </div>
+      <div class="howto-step">
+        <div class="howto-num">3</div>
+        <h4>Conversa de alinhamento</h4>
+        <p>Se houver fit, você agenda uma conversa onde Diego apresenta o método e o seu plano específico.</p>
+      </div>
+    </div>
+    <a href="https://wa.me/5532984254542?text=Olá%20Diego!%20Quero%20conhecer%20o%20Método%20RESET%20da%20Ansiedade%20e%20verificar%20se%20tenho%20perfil%20para%20entrar" class="btn btn-gold btn-lg" target="_blank" style="margin:0 auto;display:block;width:fit-content">
+      Começar agora →
+    </a>
+    <p class="howto-note">Vagas limitadas · Diego não aceita todo perfil · Atendimento exclusivo 1:1</p>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="guarantee reveal">
+  <div class="container">
+    <div class="guarantee-box">
+      <div class="guarantee-icon">🛡️</div>
+      <h2 class="guarantee-title">100% de garantia de resultado</h2>
+      <p class="guarantee-text">
+        Não ofereço garantia por marketing. Ofereço porque só trabalho com líderes que estão realmente decididos a mudar. Para quem está decidido, o método funciona sem exceção.<br><br>
+        É por isso que faço triagem antes de aceitar qualquer cliente. Se você tiver o perfil certo e se comprometer com o processo, você terá o resultado. Essa é a minha garantia, com responsabilidade real.
+      </p>
+      <div class="guarantee-cta">
+        <a href="https://wa.me/5532984254542?text=Ol%C3%A1%20Diego!%20Quero%20essa%20garantia%20e%20verificar%20minha%20vaga" class="btn btn-gold" target="_blank">Quero essa garantia → verificar minha vaga</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM É -->
+<section class="forwho reveal">
+  <div class="container">
+    <p class="section-eyebrow">Critérios de entrada</p>
+    <h2 class="section-title">Para quem é e para quem não é</h2>
+    <p class="section-sub">O Método RESET não é para todo mundo. E isso é intencional. É o que garante o resultado de quem entra.</p>
+    <div class="forwho-grid">
+      <div class="forwho-card yes">
+        <h3>✓ É pra você se...</h3>
+        <ul class="forwho-list">
+          <li>Você é empresário, empreendedor ou líder com equipe</li>
+          <li>Construiu sucesso, mas carrega um peso invisível que drena tudo</li>
+          <li>Quer resultado concreto e definitivo, sem processo interminável</li>
+          <li>Reconhece que o problema está em você, não só nas circunstâncias externas</li>
+          <li>Tem disciplina para se comprometer com o método</li>
+          <li>Está pronto para agir agora, não "quando as coisas melhorarem"</li>
+        </ul>
+      </div>
+      <div class="forwho-card no">
+        <h3>✗ Não é pra você se...</h3>
+        <ul class="forwho-list">
+          <li>Está esperando o "momento perfeito" para começar</li>
+          <li>Acredita que o problema está todo fora de você</li>
+          <li>Precisa de aprovação de terceiros antes de decidir por si mesmo</li>
+          <li>Busca solução rápida sem comprometimento real com o processo</li>
+          <li>Não tem disponibilidade para os encontros individuais mensais</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq reveal">
+  <div class="container-sm">
+    <p class="section-eyebrow">Perguntas frequentes</p>
+    <h2 class="section-title">Suas dúvidas respondidas.</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <p class="faq-q">Hipnoterapia é aquela coisa de show, de fazer pessoas agirem contra a vontade?</p>
+        <p class="faq-a">Não. Hipnoterapia clínica é uma abordagem terapêutica que permite acesso ao subconsciente, onde ficam os padrões que controlam comportamentos e reações. Você permanece consciente e em controle durante todo o processo. É uma técnica utilizada clinicamente há décadas. Nada a ver com espetáculo de palco.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Já fiz terapia e coaching e não durou. Por que o Método RESET seria diferente?</p>
+        <p class="faq-a">A terapia convencional e o coaching trabalham principalmente na camada consciente: você fala sobre o problema, ganha insight, mas os padrões subconscientes continuam rodando. O Método RESET vai à raiz: reprograma diretamente os padrões instalados no subconsciente. Por isso o resultado é mais profundo e permanente, não é uma melhora temporária.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Quanto tempo leva para perceber resultados?</p>
+        <p class="faq-a">A maioria dos clientes percebe mudanças significativas já nas primeiras semanas de programa. Clientes com ansiedade intensa, crises de pânico, medos específicos ou dificuldade para dormir relatam alívio perceptível logo nas primeiras sessões. O processo completo, de 3 a 6 meses, garante que os novos padrões estejam consolidados de forma permanente. Não é uma melhora passageira, é uma reprogramação real.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">O atendimento é presencial ou online?</p>
+        <p class="faq-a">Atendo líderes em todo o Brasil, sem restrição geográfica. As sessões acontecem por videochamada, com a mesma profundidade e resultado que o presencial. Muitos clientes relatam que a privacidade do ambiente próprio facilita ainda mais o processo.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Como funciona a garantia de 100%?</p>
+        <p class="faq-a">É simples: se você se comprometer com o processo e seguir o método como proposto, você terá resultado. Essa garantia não é marketing, é a razão pela qual faço triagem cuidadosa antes de aceitar qualquer cliente. Só trabalho com quem tem o perfil certo e está realmente decidido. Se você não tiver resultado tendo seguido o método, conversamos sobre as próximas etapas.</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">Como sei se sou o perfil certo para o método?</p>
+        <p class="faq-a">A melhor forma é a conversa inicial com Diego. Em 3 perguntas, ele consegue avaliar se o método é adequado para a sua situação específica e te dá uma resposta honesta, mesmo que a resposta seja que outro caminho é mais adequado para você agora. Não há compromisso na conversa inicial.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final reveal" id="cta">
+  <div class="container">
+    <div class="cta-scarcity">
+      <span class="urgency-dot"></span>
+      2 vagas disponíveis nesse mês
+    </div>
+    <h2>Pronto para ter uma liderança <em>poderosa e leve?</em></h2>
+    <p>Uma conversa inicial. Diego avalia seu perfil. Você entende se o Método RESET é para você. Sem pressão.</p>
+    <div class="cta-buttons">
+      <a href="https://wa.me/5532984254542?text=Olá%20Diego!%20Quero%20conhecer%20o%20Método%20RESET%20da%20Ansiedade%20e%20verificar%20se%20tenho%20vaga%20disponível" class="btn btn-wpp btn-lg" target="_blank">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Verificar minha vaga agora
+      </a>
+    </div>
+    <p style="margin-top:24px;font-size:14px;color:rgba(255,255,255,.3)">Reprograma. Lidera. Conquista.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-brand">Instituto Diego Moreira</span>
+      <span class="footer-text">Método RESET da Ansiedade · Hipnoterapia Clínica</span>
+    </div>
+  </div>
+</footer>
+
+<!-- BOTÃO WHATSAPP FIXO -->
+<a href="https://wa.me/5532984254542?text=Ol%C3%A1%20Diego!%20Quero%20conhecer%20o%20M%C3%A9todo%20RESET%20da%20Ansiedade" class="wpp-sticky" target="_blank" title="Falar com Diego no WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span class="wpp-label">Falar com Diego</span>
+</a>
+
+<script>
+  // Reveal on scroll
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.06});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = this.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(el){ el.classList.remove('open'); });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+</script>
+
+<!-- ── Rastreamento de Conversão — Cliques WhatsApp ─────────────────────────
+     Cada clique no botão WhatsApp = 1 lead = dispara evento de conversão.
+     APÓS criar a conversão em Google Ads → Ferramentas → Conversões → Nova Conversão → Website,
+     Conversão: "Contato (2)" — conta 955-723-3046 — Tag: AW-17297472874 / Label: WVXICNHVgsIcEOr6ibhA
+─────────────────────────────────────────────────────────────────────────────── -->
+<script>
+(function(){
+  'use strict';
+
+  /* ─ Captura gclid (ID do clique do anúncio) e persiste na sessão ─ */
+  var params = new URLSearchParams(window.location.search);
+  var gclid  = params.get('gclid');
+  if(gclid) sessionStorage.setItem('gads_gclid', gclid);
+
+  /* ─ Dispara conversão ─ */
+  function lead(secao) {
+    if(typeof gtag === 'undefined') return;
+
+    /* Conversão principal — Contato (2) — AW-17297472874 */
+    gtag('event', 'conversion', {
+      send_to : 'AW-17297472874/WVXICNHVgsIcEOr6ibhA',
+      value   : 1000.0,   /* valor estimado de um lead qualificado em R$ */
+      currency: 'BRL',
+      event_label: secao
+    });
+
+    /* Evento padrão do Google — alimenta Smart Bidding mesmo sem label */
+    gtag('event', 'generate_lead', {
+      currency: 'BRL',
+      value   : 1000.0,
+      event_category: 'Lead',
+      event_label   : secao
+    });
+  }
+
+  /* ─ Scroll depth como micro-conversão (ajuda o algoritmo a aprender) ─ */
+  var marcos = { 50: false, 80: false };
+  window.addEventListener('scroll', function() {
+    var pct = Math.round(window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100);
+    Object.keys(marcos).forEach(function(m) {
+      if(!marcos[m] && pct >= m) {
+        marcos[m] = true;
+        if(typeof gtag !== 'undefined') {
+          gtag('event', 'scroll_depth', { event_label: m + '%' });
+        }
+      }
+    });
+  }, { passive: true });
+
+  /* ─ Attach nos botões WhatsApp após DOM pronto ─ */
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('a[href*="wa.me"]').forEach(function(el) {
+      el.addEventListener('click', function() {
+        /* identifica a seção de origem pelo id mais próximo */
+        var sec = el.closest('[id]');
+        lead(sec ? sec.id : 'geral');
+      });
+    });
+  });
+
+})();
+</script>
+
+</body>
+</html>
